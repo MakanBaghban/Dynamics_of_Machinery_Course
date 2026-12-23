@@ -1,4 +1,4 @@
-# Dynamics_of_Machinery: Mini Project
+# Dynamics of Machinery: Mini Project
 
 This project is the design of a plate cam with an in-line roller follower, whose follower center must follow a prescribed motion consisting of a dwell, a half-rise with simple harmonic motion, a half-rise with cycloidal motion, a second dwell, a half-return with cycloidal motion, and a half-return with simple harmonic motion. The cam has a total lift of 5 in and rotates at a constant angular velocity of 1 rad/s.
 
