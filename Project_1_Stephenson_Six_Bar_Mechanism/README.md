@@ -1,4 +1,4 @@
-# Dynamics_of_Machinery: Project 1
+# Dynamics of Machinery: Project 1
 
 This project studies the kinematic and dynamic behavior of a Stephenson II six-bar mechanism, which is derived from the crank-rocker four-bar linkage. The link lengths and angles are chosen so that the input link rotates fully and continuously, and the motion is verified in the SAM simulation software.
 
