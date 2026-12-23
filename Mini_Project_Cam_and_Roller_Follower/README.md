@@ -17,4 +17,4 @@ This project is the design of a plate cam with an in-line roller follower, whose
 
 The task is to plot the first- and second-order kinematic coefficients of the follower motion and to determine the unknown rise and fall values L2, L3, L5 and L6 in the table. The design is then checked for undercutting and pressure angle, with the cam curve, the pitch curve and the pressure angle plotted as a function of cam angle. The project also asks why the motion is split into two rise and two return stages instead of a single full rise and a single full return.
 
-`MP_810699182.m` contains the MATLAB program for the follower motion, the cam and pitch profiles, the radius of curvature, and the pressure angle.
+`MATLAB/Cam_Roller_Follower.m` contains the MATLAB program for the follower motion, the cam and pitch profiles, the radius of curvature, and the pressure angle.
